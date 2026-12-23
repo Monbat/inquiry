@@ -28,14 +28,11 @@ html[dir="rtl"] .top{border-image-source:linear-gradient(270deg,var(--navy) 65%,
   color:#fff;
   position:relative;isolation:isolate;background:var(--navy);
 }
-/* Its own layer, so Arabic can mirror it. Two brand shapes over a navy field:
-   the stepped battery plates (bottom) and the letterhead's diagonal corner (top).
-   The veil sits above the shapes so the white text always stays readable. */
+/* Its own layer, so Arabic can mirror it: the stepped battery plates in the bottom corner
+   on a plain navy field. */
 .hero::before{
   content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(90deg,rgb(18 38 90/.72) 45%,rgb(18 38 90/.12)) top/100% 17rem no-repeat,
-    url("assets/bg-corner.svg") right top/10.5rem no-repeat,
-    url("assets/bg-steps.svg") left bottom/60rem auto no-repeat,
+  background:url("assets/bg-steps.svg") left bottom/60rem auto no-repeat,
     linear-gradient(135deg,#1b3678,#12265a 70%,#0f2050);
 }
 html[dir="rtl"] .hero::before{transform:scaleX(-1)}
@@ -127,8 +124,7 @@ html[lang="en"] .cities{font-family:"Jost",sans-serif;font-weight:400;font-size:
   /* keeps the plates below the headline on the short thank-you view */
   .hero{min-height:51rem}
   .hero::before{
-    background:url("assets/bg-corner.svg") right top/clamp(26rem,40vw,42rem) no-repeat,
-      url("assets/bg-steps.svg") left bottom/clamp(62rem,78vw,70rem) auto no-repeat,
+    background:url("assets/bg-steps.svg") left bottom/clamp(62rem,78vw,70rem) auto no-repeat,
       linear-gradient(115deg,#1b3678 15%,#152c66 55%,#10214f);
   }
   .hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem;padding-block:3.5rem;align-items:start}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect with MONBAT</title>
+<meta name="description" content="Send your inquiry to MONBAT industrial batteries. تواصل مع MONBAT">
+<meta name="theme-color" content="#1B3678">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Jost:wght@400;500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<a class="skip" href="#inquiry" data-i18n="skip">Skip to the form</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <img class="logo" src="assets/logo.png" width="960" height="209" alt="MONBAT - MNBT Industrial Batteries FZC">
+    <div class="lang" role="group" aria-label="Language / اللغة">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ar" lang="ar" aria-pressed="false">AR</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <section class="intro">
+        <h1 data-i18n="title">Connect with MONBAT</h1>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="tagline" data-i18n="tagline">Reliable power. Built to last.</p>
+        <p class="lead" data-i18n="lead">Tell us what you need and the right team will get back to you.</p>
+      </section>
+
+      <section class="card" id="inquiry" aria-labelledby="form-title">
+        <form id="form" action="https://api.web3forms.com/submit" method="POST">
+          <h2 id="form-title" data-i18n="formTitle">Send us your inquiry</h2>
+          <p class="hint" data-i18n="allRequired">All fields are required unless marked optional.</p>
+
+          <div class="fields">
+            <div class="field">
+              <label for="name" data-i18n="name">Full Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required maxlength="100" aria-describedby="name-error">
+              <p class="error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="company" data-i18n="company">Company Name</label>
+              <input id="company" name="company" type="text" autocomplete="organization" required maxlength="120" aria-describedby="company-error">
+              <p class="error" id="company-error"></p>
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="email">Email Address</label>
+              <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254" dir="ltr" aria-describedby="email-error">
+              <p class="error" id="email-error"></p>
+            </div>
+            <div class="field">
+              <label for="mobile" data-i18n="mobile">Mobile Number</label>
+              <input id="mobile" name="mobile" type="tel" autocomplete="tel" required maxlength="20" dir="ltr" placeholder="05XXXXXXXX" aria-describedby="mobile-hint mobile-error">
+              <p class="note" id="mobile-hint" data-i18n="mobileHint">Saudi Arabia: 05XXXXXXXX. UAE and other countries: start with + and the country code.</p>
+              <p class="error" id="mobile-error"></p>
+            </div>
+            <div class="field multi" data-multi="department">
+              <label for="department" id="department-label" data-i18n="department">Department / Service</label>
+              <div class="multi-box">
+                <button type="button" class="multi-toggle" id="department" aria-expanded="false" aria-controls="department-list" aria-labelledby="department-label department-value" aria-describedby="department-error"><span class="multi-value empty" id="department-value">Select battery ranges</span></button>
+                <div class="multi-list" id="department-list" role="group" aria-labelledby="department-label" hidden>
+                  <label class="check"><input type="checkbox" name="department" value="Reserve Power (MVR Series)"><span data-i18n="d1">Reserve Power (MVR Series)</span></label>
+                  <label class="check"><input type="checkbox" name="department" value="High Temperature (HVR Series)"><span data-i18n="d2">High Temperature (HVR Series)</span></label>
+                  <label class="check"><input type="checkbox" name="department" value="High Cycling (HVR-C Series)"><span data-i18n="d3">High Cycling (HVR-C Series)</span></label>
+                  <label class="check"><input type="checkbox" name="department" value="UPS &amp; Data Centres (UPX Series)"><span data-i18n="d4">UPS &amp; Data Centres (UPX Series)</span></label>
+                </div>
+              </div>
+              <p class="error" id="department-error"></p>
+            </div>
+            <div class="field multi" data-multi="inquiry_type">
+              <label for="inquiry_type" id="inquiry_type-label" data-i18n="type">Inquiry Type</label>
+              <div class="multi-box">
+                <button type="button" class="multi-toggle" id="inquiry_type" aria-expanded="false" aria-controls="inquiry_type-list" aria-labelledby="inquiry_type-label inquiry_type-value" aria-describedby="inquiry_type-error"><span class="multi-value empty" id="inquiry_type-value">Select inquiry types</span></button>
+                <div class="multi-list" id="inquiry_type-list" role="group" aria-labelledby="inquiry_type-label" hidden>
+                  <label class="check"><input type="checkbox" name="inquiry_type" value="Request a Quotation"><span data-i18n="t1">Request a Quotation</span></label>
+                  <label class="check"><input type="checkbox" name="inquiry_type" value="Product Inquiry"><span data-i18n="t2">Product Inquiry</span></label>
+                  <label class="check"><input type="checkbox" name="inquiry_type" value="Project Inquiry"><span data-i18n="t3">Project Inquiry</span></label>
+                  <label class="check"><input type="checkbox" name="inquiry_type" value="Business Partnership"><span data-i18n="t4">Business Partnership</span></label>
+                  <label class="check"><input type="checkbox" name="inquiry_type" value="Other" aria-controls="other-field"><span data-i18n="t5">Other</span></label>
+                </div>
+              </div>
+              <p class="error" id="inquiry_type-error"></p>
+            </div>
+            <div class="field full" id="other-field" hidden>
+              <label for="other_details" data-i18n="other">Please describe your inquiry</label>
+              <textarea id="other_details" name="other_details" rows="4" maxlength="2000" required disabled aria-describedby="other_details-error"></textarea>
+              <p class="error" id="other_details-error"></p>
+            </div>
+            <div class="field full">
+              <label for="additional_notes" data-i18n="notes">Additional Notes (Optional)</label>
+              <textarea id="additional_notes" name="additional_notes" rows="3" maxlength="2000"></textarea>
+            </div>
+          </div>
+
+          <div class="field consent">
+            <label class="check">
+              <input id="consent" name="consent" type="checkbox" value="Agreed" required aria-describedby="consent-error">
+              <span data-i18n="consent">I agree that MONBAT may use the information I submit to respond to my inquiry. It is sent through Web3Forms, our form service provider.</span>
+            </label>
+            <p class="error" id="consent-error"></p>
+          </div>
+
+          <!-- public Web3Forms key: it only allows sending to the inbox registered for it -->
+          <input type="hidden" name="access_key" value="83d22cb0-2065-4cac-8a4b-9ba4d1351e94">
+          <!-- spam trap: hidden from people; Web3Forms rejects the message if a bot ticks it -->
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="subject" value="New website inquiry - MONBAT">
+          <input type="hidden" name="from_name" value="MONBAT Inquiry Website">
+          <input type="hidden" name="page_language" id="page_language" value="en">
+
+          <div class="alert" id="alert" role="alert" hidden></div>
+          <button class="submit" id="submit" type="submit"><span data-i18n="submit">Submit Inquiry</span></button>
+          <p class="sr" id="status" role="status"></p>
+        </form>
+
+        <div class="success" id="success" tabindex="-1" hidden>
+          <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 15-17"/></svg>
+          <div lang="en" dir="ltr">
+            <h2>Thank you. Your inquiry has been sent.</h2>
+            <p>Our team will contact you using the details you provided.</p>
+          </div>
+          <div lang="ar" dir="rtl">
+            <h2>شكرًا لك، تم إرسال استفسارك بنجاح.</h2>
+            <p>سيتواصل معك فريقنا عبر بيانات الاتصال التي قدمتها.</p>
+          </div>
+          <button type="button" class="again" id="again" data-i18n="again">Send another inquiry</button>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p data-i18n="company_full">MNBT Industrial Batteries FZC</p>
+    <p class="cities" data-i18n="cities">GCC Regional Office · Sharjah, UAE</p>
+    <p class="links">
+      <a href="mailto:info@mnbtbatteries.com" dir="ltr">info@mnbtbatteries.com</a>
+      <a href="https://www.monbat.com" dir="ltr" rel="noopener">www.monbat.com</a>
+    </p>
+  </div>
+</footer>
+
+<noscript><p class="nojs">JavaScript is off: the page is shown in English. يرجى تفعيل JavaScript لعرض الصفحة بالعربية.</p></noscript>
+<script src="script.js?v=2"></script>
+</body>
+</html>
